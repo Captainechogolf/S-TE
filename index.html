@@ -1,0 +1,184 @@
+<html>
+
+<head>
+<title>Bilgisayar Programcılığı</title>
+<style>
+    .menu-link {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-size: 16px;
+        font-weight: normal;
+        transition: color 0.3s;
+    }
+    .menu-link:hover {
+        color: #3399ff;
+    }
+    
+    html {
+        scroll-behavior: smooth;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        color: white;
+        border: 1px solid white;
+    }
+    th, td {
+        border: 1px solid white;
+        padding: 12px;
+        text-align: center;
+    }
+
+    .laptop-link img {
+        transition: opacity 0.3s;
+    }
+    .laptop-link img:hover {
+        opacity: 0.8;
+    }
+
+    .separator {
+        height: 25px;
+        width: 2px;
+        background-color: white;
+        margin-left: 25px;
+        margin-right: 10px;
+    }
+
+    /* BUTON */
+    .video-link {
+        display: block;
+        width: fit-content;
+        margin: 10px auto; /* yukarı alındı */
+        padding: 12px 25px;
+        border: 2px solid white;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        letter-spacing: 1px;
+        transition: 0.3s;
+    }
+
+    .video-link:hover {
+        background-color: white;
+        color: black;
+    }
+
+    /* RESİM */
+    .video-image {
+        display: block;
+        margin: 20px auto 5px auto; /* yukarı alındı */
+        width: 200px;
+        border-radius: 10px;
+    }
+
+</style>
+</head>
+
+<body style="background-color: black; margin: 0; color: white; font-family: sans-serif;">
+
+<div style="
+font-weight: bold;
+font-size: 22px;
+border-bottom: 3px solid white;
+padding: 15px 20px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+position: sticky; top: 0; background: black; z-index: 100;">
+
+    <div style="display: flex; align-items: center;">
+        <span>Bilgi Üniversitesi</span>
+        
+        <div class="separator"></div>
+
+        <nav>
+            <a href="https://www.bilgi.edu.tr/tr/" class="menu-link" style="margin-left: 15px;">Anasayfa</a>
+            <a href="https://www.bilgi.edu.tr/tr/yasam/ogrenci/akademik-takvim/?t=pg#!?year=2025&type=PG" class="menu-link">Akademik</a>
+            <a href="dersler.html" class="menu-link">Dersler</a>
+            <a href="https://www.bilgi.edu.tr/tr/universite/iletisim/" class="menu-link">İletişim</a>
+            <a href="ekstra.html" class="menu-link">Ekstra</a>
+        </nav>
+    </div>
+
+    <a href="mailto:eposta@bilgi.edu.tr" style="color: #3399ff; text-decoration: underline; font-size: 16px; font-weight: normal;">
+        E-posta göndermek için tıklayınız.
+    </a>
+</div>
+
+<div style="margin-top:40px; margin-left:40px;">
+
+    <div style="margin-bottom: 25px;">
+        <h2 style="margin-top:0; margin-bottom: 10px; line-height: 1.2; font-size: 22px;">
+            BİLGİ ÜNİVERSİTESİ BİLGİSAYAR PROGRAMCILIĞI BÖLÜMÜ
+        </h2>
+        <hr style="border: 0; border-top: 3px solid white; width: 100%; margin-left: 0;">
+    </div>
+
+    <div style="display:flex; align-items:flex-start; gap: 40px; margin-right: 40px;">
+        
+        <a href="https://www.bilgi.edu.tr/tr/akademik/meslek-yuksekokulu/bilgisayar-teknolojileri/bilgisayar-programciligi/" class="laptop-link" style="flex-shrink: 0;">
+            <img src="laptop.png" width="250" style="border-radius: 4px; display: block;">
+        </a>
+
+        <div style="flex: 1;">
+            <p style="font-size: 16px; line-height: 1.6; margin-top: 0; margin-bottom: 20px; color: #ccc;">
+            Bilgisayar programcılığı, yazılım geliştirmeyi öğreten bir bölümdür. Bu bölümde farklı programlama dilleri öğrenerek uygulamalar, web siteleri ve çeşitli sistemler geliştiririz. Aynı zamanda problem çözme, algoritma kurma ve teknolojiyi üretme becerisi kazandırır.
+            </p>
+
+            <p style="font-size: 16px; line-height: 1.6; font-style: italic; color: #aaa;">
+            <strong>Daha günlük ve rahat bir versiyon:</strong><br>
+            “Bilgisayar programcılığında aslında bilgisayara ne yapacağını öğretmeyi öğreniyoruz. Kod yazarak uygulama, site ve program geliştiriyoruz, yani teknolojiyi sadece kullanmak yerine üretmeyi öğreniyoruz.”
+            </p>
+        </div>
+    </div>
+
+    <div id="ders-programi" style="margin-top: 100px; margin-right: 40px; padding-bottom: 100px;">
+        <h3 style="border-bottom: 1px solid #444; padding-bottom: 10px;">Bölüm Ders Programı</h3>
+        <table>
+            <thead>
+                <tr style="background-color: #222;">
+                    <th>Ders Kodu</th>
+                    <th>Ders Adı</th>
+                    <th>Kredi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>BIP101</td>
+                    <td>HTML & Web Tasarımı</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>BIP102</td>
+                    <td>Algoritma ve Programlama</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>BIP103</td>
+                    <td>Veritabanı Sistemleri</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="background-color: #111;">Ortak Alan Seçmeli Dersleri</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- RESİM -->
+    <img src="partifaresi.png.png" class="video-image">
+
+    <!-- BUTON -->
+    <a href="https://youtu.be/idYCXpSCxQ0" target="_blank" class="video-link">
+        DERS VİDEOSU 1
+    </a>
+
+</div>
+
+</body>
+
+</html>
+

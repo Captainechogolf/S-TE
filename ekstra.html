@@ -1,0 +1,73 @@
+<html>
+<head>
+<title>Ekstra</title>
+
+<style>
+body {
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+
+    /* ORTALAMA */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+video {
+    width: 500px;
+    max-width: 90%;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+h2 {
+    margin-top: 20px;
+    color: #ccc;
+}
+
+/* BUTON */
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 20px;
+    background-color: #3399ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background-color: #1a75d1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- VIDEO -->
+    <video controls autoplay muted>
+        <source src="cat.mp4.mp4" type="video/mp4">
+        Tarayıcın video desteklemiyor.
+    </video>
+
+    <!-- YAZI -->
+    <h2>Teşekkürler</h2>
+
+    <!-- GERİ BUTONU -->
+    <a href="quiz.html" class="back-btn">Ana Sayfaya Dön</a>
+
+</div>
+
+</body>
+</html>
+
